@@ -1,6 +1,6 @@
 # EdgeCart
 
-BACSE291 low-cost, event-driven smart shopping cart prototype.
+Low-cost, event-driven smart shopping cart prototype.
 
 The ESP32-CAM is the camera and Wi-Fi node. A laptop performs product recognition, transaction logic, database work, billing, and serves the customer web app. The first milestone only proves that the camera can deliver reliable JPEG still images to the laptop.
 
