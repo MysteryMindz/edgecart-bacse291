@@ -15,8 +15,6 @@ Record how many JPEGs arrive, how long each transfer takes and whether the files
 
 The planned cart uses the ESP32-CAM for capture and a laptop for recognition, billing and the customer web app. Only image capture and transfer are in scope for this milestone.
 
-The ESP32-CAM is the camera and Wi-Fi node. A laptop performs product recognition, transaction logic, database work, billing, and serves the customer web app. The first milestone only proves that the camera can deliver reliable JPEG still images to the laptop.
-
 ## Frozen project scope
 
 - Manually pushed cart
