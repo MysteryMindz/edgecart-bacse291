@@ -1,16 +1,19 @@
 # EdgeCart
 
-**A low-cost smart-cart camera milestone: capture product images on an ESP32-CAM, transfer them over Wi-Fi, and validate image reliability on a laptop.**
+Before adding product recognition to a cart, can an ESP32-CAM reliably deliver usable images to a laptop over Wi-Fi?
 
-[Capture milestone](#milestone-1-esp32-cam-to-laptop-capture) · [Firmware](firmware/README.md)
+[Capture milestone](#milestone-1-esp32-cam-to-laptop-capture) · [Firmware](firmware/README.md) · [Troubleshooting](#troubleshooting)
 
 > **Project status:** Milestone 1 capture tooling; product recognition, IR direction sensors, transaction integration and physical cart are planned, not completed here.
+
+**Run the 20-image check**  
+Record how many JPEGs arrive, how long each transfer takes and whether the files open. Keep capture failures separate from transfer delays so you can tell which part needs attention.
 
 ![Illustrative EdgeCart workflow: Capture: ESP32-CAM JPEG → Transfer: Local Wi-Fi → Measure: Success & latency → Validate: 20-image test](docs/portfolio-flow.svg)
 
 <sub>Animated workflow illustration; not a recording or performance result.</sub>
 
-Low-cost, event-driven smart shopping cart prototype.
+The planned cart uses the ESP32-CAM for capture and a laptop for recognition, billing and the customer web app. Only image capture and transfer are in scope for this milestone.
 
 The ESP32-CAM is the camera and Wi-Fi node. A laptop performs product recognition, transaction logic, database work, billing, and serves the customer web app. The first milestone only proves that the camera can deliver reliable JPEG still images to the laptop.
 
